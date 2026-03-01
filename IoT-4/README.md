@@ -41,8 +41,6 @@ IoT-4/
 │   └── camera_index.h       # HTML/CSS for web UI (embedded)
 ├── include/                 # Custom header files (if needed)
 ├── lib/                     # Private libraries
-├── test/                    # Unit tests (PlatformIO Test Runner)
-└── clean.sh                 # Build cleanup script
 ```
 
 ## Getting Started
@@ -160,12 +158,3 @@ Managed by PlatformIO (`lib_deps` in platformio.ini):
 
 - **esp32-camera** — Camera driver for ESP32 modules
 - **Arduino** — Core framework & HAL
-
-## License
-
-Check the repository root for licensing information.
-
----
-
-**Project Location**: `/Users/yuric/Documents/work-space/electronics/IoT-4/`  
-**Last Updated**: 2026-03-01

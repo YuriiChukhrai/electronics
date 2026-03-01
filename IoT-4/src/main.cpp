@@ -2,10 +2,9 @@
 #include "esp_camera.h"
 #include <WiFi.h>
 
-//
 // WARNING!!! PSRAM IC required for UXGA resolution and high JPEG quality
-//            Ensure ESP32 Wrover Module or other board with PSRAM is selected
-//            Partial images will be transmitted if image exceeds buffer size
+// Ensure ESP32 Wrover Module or other board with PSRAM is selected
+// Partial images will be transmitted if image exceeds buffer size
 
 #define CAMERA_MODEL_AI_THINKER // Has PSRAM
 #include "camera_pins.h"
@@ -47,7 +46,7 @@ void setup() {
   config.pixel_format = PIXFORMAT_JPEG;
   
   // if PSRAM IC present, init with UXGA resolution and higher JPEG quality
-  //                      for larger pre-allocated frame buffer.
+  // for larger pre-allocated frame buffer.
   if(psramFound()){
     Serial.println("psramFound()=true");
     config.frame_size = FRAMESIZE_SVGA;
